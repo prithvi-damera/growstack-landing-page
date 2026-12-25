@@ -25,6 +25,8 @@ Live preview: https://growstack-gtm-stack.vercel.app
 
 **Growstack Bricks (`investors/game.html`)** — the two-minute game, built into frame 02 of the investor page (right after the introduction, before the portfolio): the card plays it by itself as motion graphics (muted, looping, `?embed=show`), and "Play the game" opens it full-screen on the same page (`?embed=play`, `js/gamestage.js`). Not linked as a page of its own. Self-contained.
 
+**Privacy policy (`privacy.html`)** — what the site collects and why: no cookies or trackers, forms that open the visitor's own email app, readiness answers kept in the browser, the services that receive technical data (Render, Google Fonts, Fontshare, jsDelivr) and how to ask for a copy or deletion (sales@growstack.ai). Linked from the Privacy policy button at the foot of every page (`.gs-privacy` in `css/gsn.css`).
+
 ## Tech
 
 Plain HTML, CSS and JavaScript — no build step.

@@ -713,6 +713,26 @@ em{font-family:var(--f-serif);font-style:italic;font-weight:400;letter-spacing:-
 .gsn__note{ margin:18px 0 0; font-size:13.5px; line-height:1.5; color:var(--gsn-lead); }
 .gsn a:focus-visible, .gsn__menu:focus-visible{ outline:2px solid var(--gsn-green); outline-offset:3px; }
 
+/* foot of every page: the Privacy policy button (links to privacy.html), and the footer band
+   for pages without a footer of their own (contact, privacy). Footers are dark, so the button is ivory on ink. */
+.gs-privacy{
+  display:inline-flex; align-items:center; gap:8px; min-height:40px; padding:0 16px; border-radius:999px;
+  border:1px solid rgba(244,241,234,.36); background:transparent; color:#F4F1EA;
+  font:500 13px/1 "Inter",ui-sans-serif,system-ui,-apple-system,sans-serif; letter-spacing:.01em; white-space:nowrap;
+  text-decoration:none !important; transition:background-color .25s, border-color .25s, color .25s;
+}
+.gs-privacy svg{ width:14px; height:14px; flex:none; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+.gs-privacy:hover, .gs-privacy[aria-current]{ background:#F4F1EA; border-color:#F4F1EA; color:#171916; }
+.gs-privacy:focus-visible{ outline:2px solid #2DA771; outline-offset:3px; }
+.gs-legal{ display:flex; flex-wrap:wrap; align-items:center; gap:10px 24px; }
+.foot__in, .footer__bottom{ align-items:center; }
+.gs-foot{ background:#171916; color:rgba(244,241,234,.6); border-top:1px solid #33382F; }
+.gs-foot__in{
+  display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px 28px;
+  padding-top:22px; padding-bottom:max(22px,env(safe-area-inset-bottom,0px));
+  font:400 13px/1.5 "Inter",ui-sans-serif,system-ui,-apple-system,sans-serif;
+}
+
 @media (max-width:1100px){ .gsn__tabs a{ padding:0 12px; font-size:13.5px; } }
 @media (max-width:919px){ .gsn__tabs{ display:none; } .gsn__menu{ display:inline-flex; } }
 @media (max-width:680px){ .gsn{ --gsn-h:64px; } .gsn__logo{ font-size:18px; } .gsn__logo svg{ width:26px; height:26px; } }
@@ -847,7 +867,7 @@ em{font-family:var(--f-serif);font-style:italic;font-weight:400;letter-spacing:-
   </section>
 </main>
 
-<footer class="foot" data-dark><div class="wrap foot__in"><span>© 2026 Growstack AI</span><nav aria-label="Contact"><a href="mailto:sales@growstack.ai">sales@growstack.ai</a></nav></div></footer>
+<footer class="foot" data-dark><div class="wrap foot__in"><span>© 2026 Growstack AI</span><nav class="gs-legal" aria-label="Contact and privacy"><a href="mailto:sales@growstack.ai">sales@growstack.ai</a><a class="gs-privacy" href="privacy.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 19 6v5.4c0 4.3-2.9 8-7 9.4-4.1-1.4-7-5.1-7-9.4V6l7-2.8Z"/><path d="m9.2 12.1 2 2 3.8-3.9"/></svg><span>Privacy policy</span></a></nav></div></footer>
 <div class="tip" id="tip" role="tooltip" hidden></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
