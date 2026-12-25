@@ -5,7 +5,7 @@
   const form = document.querySelector('[data-contact-form]');
   if (!form) return;
 
-  const TO = 'meghana@growstack.ai';
+  const TO = 'neerja@growstack.ai';
   const note = form.querySelector('[data-form-note]');
   const defaultNote = note.textContent;
   const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
