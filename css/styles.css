@@ -988,3 +988,42 @@ html.company-open, html.company-open body { overflow: hidden; }
   .game__steps li { padding: .8vh 0; }
   .game__actions { margin-top: calc(var(--gap-y) * 1.1); }
 }
+
+/* Frame 02 — the game plays by itself on the card (motion graphics), and plays fully in the page's player */
+.game__visual { cursor: pointer; }
+.game__media { position: relative; overflow: hidden; }
+.game__live { position: absolute; inset: 0; overflow: hidden; opacity: 0; transition: opacity .8s var(--ease); }
+.game__live iframe { position: absolute; left: 0; top: 0; border: 0; transform-origin: 0 0; pointer-events: none; background: var(--paper); }
+.game__visual.is-live .game__live { opacity: 1; }
+.game__hit { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; padding: 0; border: 0; background: transparent; cursor: pointer; border-radius: 6px; }
+.game__hit:focus-visible { outline: 2px solid var(--sage); outline-offset: 4px; }
+.game__play { z-index: 3; pointer-events: none; }
+.game__visual:hover .game__play, .game__visual:focus-within .game__play { background: var(--sage); }
+.game__tag { position: absolute; left: 16px; top: 16px; z-index: 3; display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border-radius: 999px; background: rgba(23, 25, 22, .82); color: var(--paper); font: 500 12px var(--f-ui); letter-spacing: .02em; opacity: 0; transform: translateY(-4px); transition: opacity .5s var(--ease), transform .5s var(--ease); pointer-events: none; }
+.game__tag i { width: 7px; height: 7px; border-radius: 50%; background: #2DA771; box-shadow: 0 0 0 0 rgba(45, 167, 113, .6); animation: gsLive 1.8s infinite; }
+@keyframes gsLive { 0% { box-shadow: 0 0 0 0 rgba(45, 167, 113, .6); } 70% { box-shadow: 0 0 0 7px rgba(45, 167, 113, 0); } 100% { box-shadow: 0 0 0 0 rgba(45, 167, 113, 0); } }
+.game__visual.is-live .game__tag { opacity: 1; transform: none; }
+button.venture__cta { border: 0; cursor: pointer; font: inherit; }
+.gtheater { position: fixed; inset: 0; z-index: 400; display: flex; flex-direction: column; background: var(--paper); opacity: 0; transition: opacity .35s var(--ease); }
+.gtheater.is-on { opacity: 1; }
+.gtheater[hidden] { display: none; }
+.gtheater__bar { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 58px; padding: env(safe-area-inset-top, 0px) max(var(--gutter), env(safe-area-inset-right, 0px)) 0 max(var(--gutter), env(safe-area-inset-left, 0px)); border-bottom: 1px solid var(--stone); background: var(--paper); box-sizing: content-box; }
+.gtheater__title { display: inline-flex; align-items: center; gap: 10px; margin: 0; font: 600 17px var(--f-sans); letter-spacing: -.02em; color: var(--ink); }
+.gtheater__title svg { width: 24px; height: 24px; }
+.gtheater__title em { font-family: var(--f-serif); font-style: italic; font-weight: 400; font-size: 1.12em; color: var(--sage); }
+.gtheater__close { display: inline-flex; align-items: center; gap: 10px; height: 40px; padding: 0 16px 0 18px; border: 0; border-radius: 999px; background: var(--ink); color: var(--paper); font: 500 14px var(--f-ui); cursor: pointer; }
+.gtheater__close span { font-size: 18px; line-height: 1; }
+.gtheater__close:focus-visible { outline: 2px solid var(--sage); outline-offset: 3px; }
+.gtheater__stage { position: relative; flex: 1; min-height: 0; }
+.gtheater__stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+html.gtheater-open, html.gtheater-open body { overflow: hidden; }
+@media (max-width: 600px) { .gtheater__bar { height: 52px; } .gtheater__close { height: 36px; padding: 0 12px 0 14px; font-size: 13px; } .game__tag { left: 10px; top: 10px; padding: 5px 10px; font-size: 11px; } }
+
+/* Contact page: Neerja, CEO, Growstack Services */
+.contact-page__photo--neerja { position: relative; aspect-ratio: 6 / 5; background: var(--paper); border: 1px solid var(--stone); }
+.contact-page__photo--neerja img { position: absolute; right: 6%; bottom: 0; width: auto; height: 88%; aspect-ratio: 1; max-width: 56%; object-fit: cover; object-position: 50% 20%; filter: none; border-radius: 10px 10px 0 0; }
+.contact-page__photo--neerja .contact-page__caption { max-width: 30%; }
+@media (max-width: 600px) {
+  .contact-page__photo--neerja img { right: 0; height: 76%; }
+}
+@media (min-width: 1024px) and (orientation: landscape) { .contact-page__photo--neerja { flex: 1; min-height: 0; aspect-ratio: auto; margin-top: 3.4vh; } }
