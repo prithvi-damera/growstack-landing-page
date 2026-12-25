@@ -262,3 +262,22 @@ body::after { content: ""; position: fixed; inset: -50%; z-index: 200; pointer-e
 
 /* phones and tablets: the small capital labels one step larger */
 @media (max-width: 900px) { .tl__who dt { font-size: 11.5px; } }
+
+/* FRAME 05 — Questions: short answers for people, and for search and AI answers (FAQPage markup uses the same text) */
+.faq { background: var(--ivory); }
+.qa { margin-top: clamp(40px, 6vh, 64px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px clamp(16px, 2vw, 28px); align-items: start; }
+.qa__item { background: #fff; border-radius: 18px; box-shadow: 0 0 0 1px var(--line); }
+.qa__item summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 68px; padding: 14px 22px; border-radius: 18px; }
+.qa__item summary::-webkit-details-marker { display: none; }
+.qa__item h3 { margin: 0; font-size: clamp(17px, 1.25vw, 20px); font-weight: 500; letter-spacing: -.012em; line-height: 1.3; }
+.qa__item i { position: relative; flex: none; width: 14px; height: 14px; }
+.qa__item i::before, .qa__item i::after { content: ""; position: absolute; left: 0; right: 0; top: 6px; height: 1.6px; border-radius: 2px; background: var(--ink); transition: transform .3s var(--ease); }
+.qa__item i::after { transform: rotate(90deg); }
+.qa__item[open] i::after { transform: rotate(0deg); }
+.qa__item summary:hover h3 { color: var(--green-deep); }
+.qa__item summary:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+.qa__a { padding: 0 22px 20px; }
+.qa__a p { margin: 0; font-size: 16px; line-height: 1.6; color: rgba(23, 25, 22, .78); max-width: 62ch; }
+.qa__a p + p { margin-top: 10px; }
+.qa__a a { color: var(--green-deep); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 900px) { .qa { grid-template-columns: minmax(0, 1fr); } .qa__item summary { padding: 12px 18px; } .qa__a { padding: 0 18px 18px; } }

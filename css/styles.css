@@ -1022,8 +1022,11 @@ html.gtheater-open, html.gtheater-open body { overflow: hidden; }
 /* Contact page: Neerja, CEO, Growstack Services */
 .contact-page__photo--neerja { position: relative; aspect-ratio: 6 / 5; background: var(--paper); border: 1px solid var(--stone); }
 .contact-page__photo--neerja img { position: absolute; right: 6%; bottom: 0; width: auto; height: 88%; aspect-ratio: 1; max-width: 56%; object-fit: cover; object-position: 50% 20%; filter: none; border-radius: 10px 10px 0 0; }
-.contact-page__photo--neerja .contact-page__caption { max-width: 30%; }
+.contact-page__photo--neerja .contact-page__caption { max-width: 30%; color: #fff; }
 @media (max-width: 600px) {
   .contact-page__photo--neerja img { right: 0; height: 76%; }
 }
 @media (min-width: 1024px) and (orientation: landscape) { .contact-page__photo--neerja { flex: 1; min-height: 0; aspect-ratio: auto; margin-top: 3.4vh; } }
+
+/* contrast: the CEO line under each portfolio card, 5.4:1 on white */
+.ceo__sub { color: #6F6A60; }
