@@ -8,7 +8,7 @@ window.GROWSTACK_COMPANIES = {
   turgo: {
     index: '01',
     logo: '/assets/img/logos/turgo.svg',
-    name: 'Turgo.ai',
+    name: 'turgo.ai',
     category: 'AI Marketing & Revenue Engine',
     headline: 'Big-company autonomous marketing for B2B SaaS and services.',
     description:
@@ -42,11 +42,11 @@ window.GROWSTACK_COMPANIES = {
   b2bdata: {
     index: '02',
     logo: '/assets/img/logos/b2bdata.svg',
-    name: 'B2BData.tech',
+    name: 'b2bdata.tech',
     category: 'B2B Data Intelligence',
     headline: 'Find the right people. Unlock the right opportunities.',
     description:
-      'B2BData.tech is a B2B data intelligence and enrichment platform that helps businesses discover companies, identify decision-makers, enrich contact information and build targeted prospecting lists.',
+      'b2bdata.tech is a B2B data intelligence and enrichment platform that helps businesses discover companies, identify decision-makers, enrich contact information and build targeted prospecting lists.',
     capabilities: ['Company discovery', 'Decision-maker identification', 'Contact data enrichment', 'Targeted prospecting lists'],
     ceo: { name: 'Srikanth Inuganti', title: 'Chief Executive Officer', linkedin: 'https://www.linkedin.com/in/srikanth-inuganti-032188173/', photo: '/assets/img/ceo-srikanth.jpg' },
     team: 3,
