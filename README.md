@@ -23,7 +23,7 @@ Live preview: https://growstack-gtm-stack.vercel.app
 
 **Partners (`partners.html`)** — become a Growstack partner: commission rates, an earnings calculator, how Growstack helps, the four steps and an application form that opens a pre-filled email to sales@growstack.ai. Self-contained.
 
-**Growstack Bricks (`investors/game.html`)** — the two-minute game. On the investor page it is frame 02, right after the introduction and before the portfolio. Self-contained.
+**Growstack Bricks (`investors/game.html`)** — the two-minute game, built into frame 02 of the investor page (right after the introduction, before the portfolio): the card plays it by itself as motion graphics (muted, looping, `?embed=show`), and "Play the game" opens it full-screen on the same page (`?embed=play`, `js/gamestage.js`). Not linked as a page of its own. Self-contained.
 
 ## Tech
 
