@@ -42,7 +42,7 @@ em{font-family:var(--f-serif);font-style:italic;font-weight:400;letter-spacing:-
 .tag{display:inline-flex;align-items:center;gap:12px;font-family:var(--f-ui);font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--green-deep)}
 .tag::before{content:"";width:26px;height:1px;background:currentColor}
 .dark .tag{color:var(--mint)}
-.h1{font-size:clamp(40px,min(5.3vw,9.2vh),92px);font-weight:500;letter-spacing:-.035em;line-height:.98;text-wrap:balance}
+.h1{font-size:clamp(40px,min(5.3vw,9.2vh),78px);font-weight:500;letter-spacing:-.035em;line-height:.98;text-wrap:balance}
 .h2{font-size:clamp(32px,min(3.9vw,7vh),64px);font-weight:500;letter-spacing:-.03em;line-height:1.04;text-wrap:balance}
 .h1 em,.h2 em{font-size:1.06em;letter-spacing:-.01em;color:var(--green-deep)}
 .dark .h1 em,.dark .h2 em{color:var(--mint)}
@@ -147,7 +147,7 @@ em{font-family:var(--f-serif);font-style:italic;font-weight:400;letter-spacing:-
 .map .mh.l{text-align:left}
 .mh .ls{display:none}
 .map.mini .mh .lf{display:none}.map.mini .mh .ls{display:inline}
-.map .mn{font-family:var(--f-ui);font-size:14px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:6px}
+.map .mn{font-family:var(--f-ui);font-size:14px;font-weight:500;line-height:1.15;overflow-wrap:break-word;padding-right:6px}
 .cell{height:30px;border-radius:7px;background:var(--sand);display:grid;place-items:center;font-family:var(--f-ui);font-size:13px;font-weight:600;color:var(--ink)}
 .cell.l0{background:var(--l1)}.cell.l1{background:var(--l2)}.cell.l2{background:var(--l3)}.cell.l3{background:var(--l4)}.cell.l4{background:var(--l5)}
 .cell.ns{background:repeating-linear-gradient(45deg,#D9D3C7 0 3px,#F4F1EA 3px 7px)}
@@ -511,6 +511,9 @@ em{font-family:var(--f-serif);font-style:italic;font-weight:400;letter-spacing:-
 .hname:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .hdr.is-dark .hname:hover{color:var(--ivory)}
 
+/* phones: small capital labels one step larger, easier to read */
+@media(max-width:900px){.kk,.pc dt,.tl__who dt,.ckhead .co b,.tn .to b,.tn .nx b,.arow .aq b,.arow small,.wfb .kk,.fits .kk{font-size:11.5px}}
+
 /* ---------- partners page ---------- */
 .hnav{display:flex;gap:4px 22px;align-items:center;font-family:var(--f-ui);font-size:14px;font-weight:500}
 .hnav a{color:var(--lead);padding:10px 0;border-bottom:1px solid transparent;transition:border-color .3s,color .3s;white-space:nowrap}
@@ -621,15 +624,112 @@ em{font-family:var(--f-serif);font-style:italic;font-weight:400;letter-spacing:-
 .gets svg{width:22px;height:22px;fill:none;stroke:var(--mint);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-top:1px}
 
 </style>
+<style>
+/* Growstack site tabs — one top bar on every page of growstack.ai.
+   Logo left, the tabs right. Clear over the first screen, a solid backing once scrolled,
+   light over dark sections. Under 920px the tabs fold into a Menu button and a sheet. */
+.gsn{
+  --gsn-ink:#171916; --gsn-ivory:#F4F1EA; --gsn-white:#FFFFFF; --gsn-line:#D9D3C7; --gsn-line-dark:#33382F;
+  --gsn-lead:rgba(23,25,22,.74); --gsn-green:#2DA771; --gsn-green-deep:#1E5C43; --gsn-ease:cubic-bezier(.16,1,.3,1);
+  --gsn-h:76px; --gsn-gutter:var(--gutter,clamp(20px,4vw,64px)); --gsn-max:var(--max,1360px);
+  position:fixed; inset:0 0 auto; z-index:150; height:var(--gsn-h); color:var(--gsn-ink);
+  font-family:"Inter",ui-sans-serif,system-ui,-apple-system,sans-serif; -webkit-font-smoothing:antialiased;
+  transition:transform .45s var(--gsn-ease), color .35s var(--gsn-ease);
+}
+.gsn::before{
+  content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
+  background:rgba(244,241,234,.94); -webkit-backdrop-filter:saturate(1.2) blur(12px); backdrop-filter:saturate(1.2) blur(12px);
+  border-bottom:1px solid var(--gsn-line); transform:translateY(-101%);
+  transition:transform .45s var(--gsn-ease), background-color .35s, border-color .35s;
+}
+.gsn.is-scrolled::before, .gsn.is-open::before{ transform:none; }
+.gsn.is-dark{ color:var(--gsn-ivory); }
+.gsn.is-dark::before{ background:rgba(23,25,22,.94); border-bottom-color:var(--gsn-line-dark); }
+.gsn.is-away{ transform:translateY(-105%); }
+.gsn__in{
+  position:relative; height:100%; margin-inline:auto; display:flex; align-items:center; gap:20px;
+  width:min(100% - 2*max(var(--gsn-gutter),env(safe-area-inset-left,0px),env(safe-area-inset-right,0px)), var(--gsn-max));
+}
+.gsn a{ color:inherit; text-decoration:none; }
+.gsn__logo{
+  display:inline-flex; align-items:center; gap:10px; margin-right:auto; white-space:nowrap;
+  font-family:"General Sans","Inter",ui-sans-serif,system-ui,sans-serif; font-size:19px; font-weight:600; letter-spacing:-.03em; line-height:1;
+}
+.gsn__logo svg{ width:28px; height:28px; flex:none; }
+
+/* tabs: one pill group, the current page in ink */
+.gsn__tabs{
+  display:flex; align-items:center; gap:2px; padding:4px; border-radius:999px;
+  background:rgba(255,255,255,.78); box-shadow:inset 0 0 0 1px var(--gsn-line);
+  transition:background-color .35s, box-shadow .35s;
+}
+.gsn__tabs a{
+  display:inline-flex; align-items:center; gap:7px; height:38px; padding:0 15px; border-radius:999px;
+  font-size:14px; font-weight:500; line-height:1; color:var(--gsn-lead); white-space:nowrap;
+  transition:background-color .25s, color .25s;
+}
+.gsn__tabs a:hover{ color:var(--gsn-ink); background:rgba(23,25,22,.06); }
+.gsn__tabs a[aria-current]{ background:var(--gsn-ink); color:var(--gsn-ivory); }
+.gsn__play{ width:8px; height:9px; flex:none; fill:currentColor; opacity:.8; }
+.gsn.is-dark .gsn__tabs{ background:rgba(244,241,234,.06); box-shadow:inset 0 0 0 1px var(--gsn-line-dark); }
+.gsn.is-dark .gsn__tabs a{ color:rgba(244,241,234,.74); }
+.gsn.is-dark .gsn__tabs a:hover{ color:var(--gsn-ivory); background:rgba(244,241,234,.08); }
+.gsn.is-dark .gsn__tabs a[aria-current]{ background:var(--gsn-ivory); color:var(--gsn-ink); }
+
+/* phones and tablets: a Menu button and a sheet */
+.gsn__menu{
+  display:none; align-items:center; gap:10px; height:44px; padding:0 18px 0 16px; border:0; border-radius:999px;
+  background:var(--gsn-ink); color:var(--gsn-ivory); font:500 14px/1 "Inter",ui-sans-serif,system-ui,sans-serif; cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.gsn__menu i{ position:relative; display:block; width:16px; height:10px; }
+.gsn__menu i::before, .gsn__menu i::after{
+  content:""; position:absolute; left:0; right:0; height:1.6px; border-radius:2px; background:currentColor;
+  transition:transform .3s var(--gsn-ease), top .3s var(--gsn-ease);
+}
+.gsn__menu i::before{ top:1px; } .gsn__menu i::after{ top:7.4px; }
+.gsn.is-open .gsn__menu i::before{ top:4.2px; transform:rotate(45deg); }
+.gsn.is-open .gsn__menu i::after{ top:4.2px; transform:rotate(-45deg); }
+.gsn.is-dark .gsn__menu{ background:var(--gsn-ivory); color:var(--gsn-ink); }
+.gsn.is-open .gsn__menu{ background:var(--gsn-ink); color:var(--gsn-ivory); }
+.gsn__sheet{
+  position:absolute; left:0; right:0; top:var(--gsn-h); max-height:calc(100vh - var(--gsn-h)); max-height:calc(100dvh - var(--gsn-h)); overflow:auto;
+  background:var(--gsn-ivory); color:var(--gsn-ink); border-bottom:1px solid var(--gsn-line); box-shadow:0 36px 60px -36px rgba(23,25,22,.4);
+  padding:6px max(var(--gsn-gutter),env(safe-area-inset-left,0px)) 26px max(var(--gsn-gutter),env(safe-area-inset-right,0px));
+  animation:gsnIn .35s var(--gsn-ease);
+}
+.gsn__sheet[hidden]{ display:none; }
+@keyframes gsnIn{ from{ opacity:0; transform:translateY(-8px); } to{ opacity:1; transform:none; } }
+.gsn__sheet a{
+  display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:60px; border-bottom:1px solid var(--gsn-line);
+  font-family:"General Sans","Inter",ui-sans-serif,system-ui,sans-serif; font-size:22px; font-weight:500; letter-spacing:-.02em; color:var(--gsn-ink);
+}
+.gsn__sheet a span:last-child{ font-family:"Inter",sans-serif; font-size:16px; color:var(--gsn-lead); transition:transform .3s var(--gsn-ease); }
+.gsn__sheet a:hover span:last-child{ transform:translateX(3px); }
+.gsn__sheet a[aria-current]{ color:var(--gsn-green-deep); }
+.gsn__sheet a[aria-current] span:first-child::after{
+  content:""; display:inline-block; width:7px; height:7px; margin-left:10px; border-radius:50%; background:var(--gsn-green); vertical-align:middle;
+}
+.gsn__note{ margin:18px 0 0; font-size:13.5px; line-height:1.5; color:var(--gsn-lead); }
+.gsn a:focus-visible, .gsn__menu:focus-visible{ outline:2px solid var(--gsn-green); outline-offset:3px; }
+
+@media (max-width:1100px){ .gsn__tabs a{ padding:0 12px; font-size:13.5px; } }
+@media (max-width:919px){ .gsn__tabs{ display:none; } .gsn__menu{ display:inline-flex; } }
+@media (max-width:680px){ .gsn{ --gsn-h:64px; } .gsn__logo{ font-size:18px; } .gsn__logo svg{ width:26px; height:26px; } }
+@media (min-width:2200px){ .gsn__logo{ font-size:22px; } .gsn__logo svg{ width:32px; height:32px; } .gsn__tabs a{ height:42px; padding:0 18px; font-size:15.5px; } }
+@media (prefers-reduced-motion:reduce){ .gsn, .gsn::before, .gsn__sheet{ transition:none; animation:none; } }
+
+</style>
 </head>
 <body>
-<header class="hdr" id="hdr"><div class="in">
-  <a class="logo" href="index.html" aria-label="Growstack home"><svg viewBox="4 4 217 217" aria-hidden="true"><path fill="#2DA771" fill-rule="evenodd" d="M115 221 L221 141 L221 137 L197 114 L197 111 L221 88 L221 84 L115 4 L110 4 L4 84 L4 88 L28 111 L28 114 L4 137 L4 141 L110 221 Z M114 168 L111 168 L96 156 L95 111 L89 111 L65 130 L61 129 L40 113 L112 58 L185 112 L164 129 L160 130 L136 111 L130 111 L129 156 Z"/></svg><span>Growstack</span></a>
-  <a class="hname" href="#top">Partners</a>
-  <span class="hsp"></span>
-  <nav class="hnav" aria-label="On this page"><a href="#rates">Rates</a><a href="#calculator">Calculator</a><a href="#help">How we help</a><a href="#how">How it works</a><a href="#faq">Questions</a></nav>
-  <a class="pill go" href="#apply"><span>Become a partner</span><i aria-hidden="true">↓</i></a>
-</div></header>
+<header class="gsn" data-gsn data-page="partners" id="hdr">
+    <div class="gsn__in">
+      <a class="gsn__logo" href="./" aria-label="Growstack home"><svg viewBox="4 4 217 217" aria-hidden="true"><path fill="#2DA771" fill-rule="evenodd" d="M115 221 L221 141 L221 137 L197 114 L197 111 L221 88 L221 84 L115 4 L110 4 L4 84 L4 88 L28 111 L28 114 L4 137 L4 141 L110 221 Z M114 168 L111 168 L96 156 L95 111 L89 111 L65 130 L61 129 L40 113 L112 58 L185 112 L164 129 L160 130 L136 111 L130 111 L129 156 Z"/></svg><span>Growstack</span></a>
+      <nav class="gsn__tabs" aria-label="Main"><a href="./" data-k="home">Home</a><a href="readiness.html" data-k="readiness">GTM readiness</a><a href="#top" data-k="partners" aria-current="page">Partners</a><a href="investors/" data-k="investors">Investors</a><a href="investors/#game" data-k="game">The game<svg class="gsn__play" viewBox="0 0 8 9" aria-hidden="true"><path d="M0 0l8 4.5L0 9z"/></svg></a><a href="contact.html" data-k="contact">Contact</a></nav>
+      <button class="gsn__menu" type="button" aria-expanded="false" aria-controls="gsn-sheet"><span>Menu</span><i aria-hidden="true"></i></button>
+    </div>
+    <div class="gsn__sheet" id="gsn-sheet" hidden><nav aria-label="Main"><a href="./" data-k="home"><span>Home</span><span aria-hidden="true">→</span></a><a href="readiness.html" data-k="readiness"><span>GTM readiness</span><span aria-hidden="true">→</span></a><a href="#top" data-k="partners" aria-current="page"><span>Partners</span><span aria-hidden="true">→</span></a><a href="investors/" data-k="investors"><span>Investors</span><span aria-hidden="true">→</span></a><a href="investors/#game" data-k="game"><span>The game</span><span aria-hidden="true">→</span></a><a href="contact.html" data-k="contact"><span>Contact</span><span aria-hidden="true">→</span></a></nav><p class="gsn__note">AI go-to-market, done with your team.</p></div>
+  </header>
 
 <main>
   <!-- 01 the offer -->
@@ -747,7 +847,7 @@ em{font-family:var(--f-serif);font-style:italic;font-weight:400;letter-spacing:-
   </section>
 </main>
 
-<footer class="foot" data-dark><div class="wrap foot__in"><span>© 2026 Growstack AI</span><nav aria-label="Footer"><a href="index.html#approach">Our approach</a><a href="index.html#how">How it works</a><a href="readiness.html">GTM readiness</a><a href="partners.html">Partners</a><a href="investors/">Investors</a><a href="contact.html" target="_blank" rel="noopener">Contact</a></nav></div></footer>
+<footer class="foot" data-dark><div class="wrap foot__in"><span>© 2026 Growstack AI</span><nav aria-label="Contact"><a href="mailto:sales@growstack.ai">sales@growstack.ai</a></nav></div></footer>
 <div class="tip" id="tip" role="tooltip" hidden></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -962,6 +1062,95 @@ addEventListener('keydown', e => { if (e.key === 'Escape') hideTip(); });
 reqChrome();
 
 }
+</script>
+<script>
+/* Growstack site tabs — behaviour for the top bar on every page.
+   - solid backing once scrolled, light over [data-dark] sections (unless the page's own script already does it)
+   - phones: the bar slides away while reading down and comes back on any scroll up
+   - Menu button and sheet under 920px (Esc, outside tap and a link close it)
+   - tabs that point at a section of this page (data-spy) light up while that section is in view */
+(() => {
+  'use strict';
+  const bar = document.querySelector('[data-gsn]');
+  if (!bar) return;
+  const btn = bar.querySelector('.gsn__menu');
+  const sheet = bar.querySelector('.gsn__sheet');
+  const pageKey = bar.getAttribute('data-page') || '';
+  const pageDoesChrome = bar.hasAttribute('data-header') || bar.id === 'hdr';
+  const stay = bar.hasAttribute('data-stay'); // pages with their own sticky bar under the tabs keep the tabs in place
+  const small = window.matchMedia('(max-width: 919px)');
+  const links = [...bar.querySelectorAll('a[data-k]')];
+  const spies = [...new Set(links.map((a) => a.getAttribute('data-spy')).filter(Boolean))]
+    .map((sel) => [sel, document.querySelector(sel)]).filter(([, el]) => el);
+  let lastY = window.scrollY, ticking = false, current = '';
+
+  const overDark = () => {
+    const hit = document.elementsFromPoint(window.innerWidth / 2, bar.offsetHeight / 2).find((el) => !bar.contains(el));
+    return !!(hit && hit.closest('[data-dark]'));
+  };
+  const setCurrent = (key) => {
+    if (key === current) return;
+    current = key;
+    links.forEach((a) => {
+      if (a.getAttribute('data-k') === key) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+  };
+  const spy = () => {
+    let key = pageKey;
+    const line = window.innerHeight * 0.45;
+    spies.forEach(([sel, el]) => {
+      const r = el.getBoundingClientRect();
+      if (r.top <= line && r.bottom > line) {
+        const a = links.find((l) => l.getAttribute('data-spy') === sel);
+        if (a) key = a.getAttribute('data-k');
+      }
+    });
+    setCurrent(key);
+  };
+  const update = () => {
+    ticking = false;
+    const y = window.scrollY;
+    if (!pageDoesChrome) {
+      bar.classList.toggle('is-scrolled', y > 8);
+      bar.classList.toggle('is-dark', overDark());
+    }
+    const open = bar.classList.contains('is-open');
+    if (small.matches && !open && !stay) {
+      if (Math.abs(y - lastY) > 6) bar.classList.toggle('is-away', y > lastY && y > 160);
+    } else bar.classList.remove('is-away');
+    if (y <= 160) bar.classList.remove('is-away');
+    spy();
+    lastY = y;
+  };
+  const request = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+
+  const setOpen = (open) => {
+    if (!btn || !sheet) return;
+    bar.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.querySelector('span').textContent = open ? 'Close' : 'Menu';
+    sheet.hidden = !open;
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+    if (open) { bar.classList.remove('is-away'); const first = sheet.querySelector('a'); if (first) first.focus({ preventScroll: true }); }
+  };
+  if (btn) btn.addEventListener('click', () => setOpen(!bar.classList.contains('is-open')));
+  if (sheet) sheet.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && bar.classList.contains('is-open')) { setOpen(false); btn.focus(); }
+  });
+  document.addEventListener('click', (e) => {
+    if (bar.classList.contains('is-open') && !bar.contains(e.target)) setOpen(false);
+  });
+  const onSize = () => { if (!small.matches && bar.classList.contains('is-open')) setOpen(false); request(); };
+  if (small.addEventListener) small.addEventListener('change', onSize); else small.addListener(onSize);
+
+  window.addEventListener('scroll', request, { passive: true });
+  window.addEventListener('resize', onSize, { passive: true });
+  window.addEventListener('hashchange', request);
+  update();
+})();
+
 </script>
 </body>
 </html>

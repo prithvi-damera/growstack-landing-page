@@ -17,11 +17,13 @@ Live preview: https://growstack-gtm-stack.vercel.app
 
 **Contact (`contact.html`)** — contact form and direct email.
 
+**Top tabs on every page (`css/gsn.css`, `js/gsn.js`)** — Home, GTM readiness, Partners, Investors, The game, Contact. The current page is in ink; under 920px the tabs fold into a Menu button. The readiness and partners pages carry the same bar inline.
+
 **GTM AI Automation Readiness (`readiness.html`)** — a self-check: 32 questions across eight programs (content, inbound, outbound, paid, voice, RevOps, marketing ops, sales ops), a readiness score, a heatmap of the answers, a diagnosis and a 30 to 90 day plan with the matching Growstack products. Answers stay in the visitor's browser (localStorage). Self-contained: its CSS and JavaScript are inline.
 
 **Partners (`partners.html`)** — become a Growstack partner: commission rates, an earnings calculator, how Growstack helps, the four steps and an application form that opens a pre-filled email to sales@growstack.ai. Self-contained.
 
-**Growstack Bricks (`investors/game.html`)** — the two-minute game, linked from frame 04 of the investor page. Self-contained.
+**Growstack Bricks (`investors/game.html`)** — the two-minute game. On the investor page it is frame 02, right after the introduction and before the portfolio. Self-contained.
 
 ## Tech
 

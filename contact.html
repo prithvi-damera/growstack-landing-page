@@ -12,20 +12,20 @@
   <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
   <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&amp;display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500&amp;display=swap">
-  <link rel="stylesheet" href="css/styles.css?v=20261210a">
+  <link rel="stylesheet" href="css/styles.css?v=20261226b">
+  <link rel="stylesheet" href="css/gsn.css?v=20261226b">
 </head>
 
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="header is-scrolled">
-    <div class="wrap header__inner">
-      <a class="logo" href="index.html" aria-label="Growstack AI — home">
-        <svg class="logo__mark" viewBox="4 4 217 217" aria-hidden="true"><path fill="#2DA771" fill-rule="evenodd" d="M115 221 L221 141 L221 137 L197 114 L197 111 L221 88 L221 84 L115 4 L110 4 L4 84 L4 88 L28 111 L28 114 L4 137 L4 141 L110 221 Z M114 168 L111 168 L96 156 L95 111 L89 111 L65 130 L61 129 L40 113 L112 58 L185 112 L164 129 L160 130 L136 111 L130 111 L129 156 Z"/></svg>
-        Growstack
-      </a>
-      <a class="header__contact" href="index.html">Back to Growstack</a>
+  <header class="gsn" data-gsn data-page="contact">
+    <div class="gsn__in">
+      <a class="gsn__logo" href="./" aria-label="Growstack home"><svg viewBox="4 4 217 217" aria-hidden="true"><path fill="#2DA771" fill-rule="evenodd" d="M115 221 L221 141 L221 137 L197 114 L197 111 L221 88 L221 84 L115 4 L110 4 L4 84 L4 88 L28 111 L28 114 L4 137 L4 141 L110 221 Z M114 168 L111 168 L96 156 L95 111 L89 111 L65 130 L61 129 L40 113 L112 58 L185 112 L164 129 L160 130 L136 111 L130 111 L129 156 Z"/></svg><span>Growstack</span></a>
+      <nav class="gsn__tabs" aria-label="Main"><a href="./" data-k="home">Home</a><a href="readiness.html" data-k="readiness">GTM readiness</a><a href="partners.html" data-k="partners">Partners</a><a href="investors/" data-k="investors">Investors</a><a href="investors/#game" data-k="game">The game<svg class="gsn__play" viewBox="0 0 8 9" aria-hidden="true"><path d="M0 0l8 4.5L0 9z"/></svg></a><a href="contact.html" data-k="contact" aria-current="page">Contact</a></nav>
+      <button class="gsn__menu" type="button" aria-expanded="false" aria-controls="gsn-sheet"><span>Menu</span><i aria-hidden="true"></i></button>
     </div>
+    <div class="gsn__sheet" id="gsn-sheet" hidden><nav aria-label="Main"><a href="./" data-k="home"><span>Home</span><span aria-hidden="true">→</span></a><a href="readiness.html" data-k="readiness"><span>GTM readiness</span><span aria-hidden="true">→</span></a><a href="partners.html" data-k="partners"><span>Partners</span><span aria-hidden="true">→</span></a><a href="investors/" data-k="investors"><span>Investors</span><span aria-hidden="true">→</span></a><a href="investors/#game" data-k="game"><span>The game</span><span aria-hidden="true">→</span></a><a href="contact.html" data-k="contact" aria-current="page"><span>Contact</span><span aria-hidden="true">→</span></a></nav><p class="gsn__note">AI go-to-market, done with your team.</p></div>
   </header>
 
   <main id="main" class="contact-page">
@@ -71,6 +71,7 @@
     </div>
   </main>
 
+  <script src="js/gsn.js?v=20261226b" defer></script>
   <script src="js/contact.js?v=20261205a" defer></script>
 </body>
 </html>
