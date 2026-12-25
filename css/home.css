@@ -259,3 +259,6 @@ body::after { content: ""; position: fixed; inset: -50%; z-index: 200; pointer-e
   .w > span { transform: none !important; }
   .js .portrait.is-in img { animation: none; }
 }
+
+/* phones and tablets: the small capital labels one step larger */
+@media (max-width: 900px) { .tl__who dt { font-size: 11.5px; } }

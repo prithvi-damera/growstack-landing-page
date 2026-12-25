@@ -961,7 +961,7 @@ html.company-open, html.company-open body { overflow: hidden; }
 .ceo__media--initials img { position: relative; z-index: 1; }
 
 /* ==========================================================================
-   FRAME 04 — The game (Growstack Bricks, investors/game.html)
+   FRAME 02 — The game (Growstack Bricks, investors/game.html)
    ========================================================================== */
 .game__grid { align-items: center; row-gap: 48px; }
 .game__text { grid-column: 1 / 6; }
