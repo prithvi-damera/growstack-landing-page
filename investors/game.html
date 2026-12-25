@@ -1861,5 +1861,27 @@ window.GSB = {get S(){ return S; }, get SHW(){ return SHW; }, get W(){ return W;
 
 })();
 </script>
+<style>.embed #coverd .small a{display:none}.embed a.brand{cursor:default}</style>
+<script>
+/* Built into the investor page: ?embed=show plays by itself on a loop, muted (the motion graphics on the card);
+   ?embed=play is the full game in the page's player. Links back to the investor page are not needed there. */
+(() => {
+  const mode = new URLSearchParams(location.search).get('embed');
+  if (!mode) return;
+  document.documentElement.classList.add('embed', 'embed-' + mode);
+  const brand = document.querySelector('a.brand');
+  if (brand) { brand.removeAttribute('href'); brand.removeAttribute('title'); brand.addEventListener('click', e => e.preventDefault()); }
+  if (mode !== 'show') return;
+  try { SND = false; } catch (e) {}
+  let waiting = false;
+  const run = () => { try { window.GSB.autoPlay(); } catch (e) {} };
+  setTimeout(run, 400);
+  setInterval(() => {
+    let auto = true;
+    try { auto = window.GSB.S.auto; } catch (e) {}
+    if (!auto && !waiting) { waiting = true; setTimeout(() => { waiting = false; run(); }, 6500); }
+  }, 800);
+})();
+</script>
 </body>
 </html>
