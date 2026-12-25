@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://growstack.ai/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image><image:loc>https://growstack.ai/assets/img/og-home.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://growstack.ai/readiness.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image><image:loc>https://growstack.ai/assets/img/og-readiness.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://growstack.ai/partners.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image><image:loc>https://growstack.ai/assets/img/og-partners.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://growstack.ai/investors/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image><image:loc>https://growstack.ai/assets/img/og-investors.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://growstack.ai/contact.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image><image:loc>https://growstack.ai/assets/img/og-contact.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://growstack.ai/privacy.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image><image:loc>https://growstack.ai/assets/img/og-privacy.jpg</image:loc></image:image>
+  </url>
+</urlset>

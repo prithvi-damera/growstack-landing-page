@@ -27,6 +27,8 @@ Live preview: https://growstack-gtm-stack.vercel.app
 
 **Privacy policy (`privacy.html`)** — what the site collects and why: no cookies or trackers, forms that open the visitor's own email app, readiness answers kept in the browser, the services that receive technical data (Render, Google Fonts, Fontshare, jsDelivr) and how to ask for a copy or deletion (sales@growstack.ai). Linked from the Privacy policy button at the foot of every page (`.gs-privacy` in `css/gsn.css`).
 
+**Search and AI answers** — every page has its own title, description, canonical link, Open Graph and X card (share images in `assets/img/og-*.jpg`) and schema.org JSON-LD (Organization, WebSite, WebPage, breadcrumbs; Service and Person on Home; WebApplication on GTM readiness; the portfolio as an ItemList on Investors; FAQPage where a page shows questions). `robots.txt` welcomes all crawlers, AI search and assistant crawlers included; `sitemap.xml` lists the six pages; `llms.txt` is a plain summary for AI tools; `favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `icon-*.png` and `site.webmanifest` give search results a real icon; `404.html` is the page-not-found page. The game file and `fonts.html` carry noindex.
+
 ## Tech
 
 Plain HTML, CSS and JavaScript — no build step.

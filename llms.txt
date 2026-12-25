@@ -1,0 +1,28 @@
+# Growstack
+
+> Growstack is an AI go-to-market company. Growstack Services helps B2B teams reset how they go to market and build AI signal workflows that turn live buying signals into qualified pipeline, inside the tools they already use. Growstack AI builds and backs AI growth companies, including turgo.ai, b2bdata.tech, VoiceCab and Pipey.
+
+- Approach: “Don’t automate yesterday’s thinking.” AI carries the repetitive work (signal research, outreach and follow-ups on email, LinkedIn and WhatsApp, replies and meeting booking, CRM updates and reporting). People own the judgment, the voice, the relationships and the approvals: nothing goes out without a person’s yes.
+- Engagement: Audit & Reset (two weeks, fixed scope), then Build & Align (two weeks, one signal workflow live in your stack), then Review & Evolve (at 30 and 90 days). Growstack works inside the tools a team already uses.
+- Leadership: Neerja Bhatia, CEO, Growstack Services.
+- Contact: sales@growstack.ai for sales and partners; neerja@growstack.ai on the contact page.
+
+## Pages
+
+- [Home](https://growstack.ai/): what Growstack does, the approach, how an engagement works, and questions.
+- [GTM AI Automation Readiness Assessment](https://growstack.ai/readiness.html): a free 7-minute self-check with 32 questions across 8 programs (content, inbound, outbound, paid, voice, RevOps, marketing ops, sales ops); a score, the gaps and a 30 to 90 day plan.
+- [Partner program](https://growstack.ai/partners.html): sell turgo, b2bdata.tech, VoiceCab, GTM Clutch and every Growstack product; earn 20% (turgo business, b2bdata.tech and most products), 15% (turgo Enterprise) or 10% (turgo self-serve) of every payment while customers stay.
+- [For investors](https://growstack.ai/investors/): Growstack AI's portfolio and how it builds companies.
+- [Contact](https://growstack.ai/contact.html): products, partnerships and investment.
+
+## Portfolio
+
+- [turgo.ai](https://turgo.ai/): AI marketing and revenue engine: autonomous marketing for B2B SaaS and services. turgo finds companies that are ready to buy, reaches them on LinkedIn, email, WhatsApp and ads, and follows up until the meeting is booked, with approval on every message.
+- [b2bdata.tech](https://b2bdata.tech/): B2B data intelligence: discover companies, identify decision-makers, enrich contacts and build targeted prospecting lists.
+- [VoiceCab](https://voicecab.tech/): AI voice calling that answers queries, qualifies leads and runs inbound and outbound operations.
+- [Pipey](https://pipey.tech/): Integration infrastructure that connects applications, APIs and services to synchronise data and automate workflows across systems.
+
+## Optional
+
+- [Privacy policy](https://growstack.ai/privacy.html)
+- [Sitemap](https://growstack.ai/sitemap.xml)
