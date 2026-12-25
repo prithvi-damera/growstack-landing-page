@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Growstack AI — For investors</title>
-  <meta name="description" content="Growstack is an investment and venture-building platform that builds and backs specialised AI businesses — Turgo.ai, B2BData.tech, VoiceCab and Pipey — forming one connected go-to-market stack.">
+  <meta name="description" content="Growstack is an investment and venture-building platform that builds and backs specialised AI businesses — turgo.ai, b2bdata.tech, VoiceCab and Pipey — forming one connected go-to-market stack.">
   <meta name="theme-color" content="#F4F1EA">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Growstack AI — For investors">
@@ -18,7 +18,8 @@
   <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&amp;display=swap">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500&amp;display=swap">
   <link rel="preload" as="image" href="../assets/img/prithvi-brick.webp" type="image/webp">
-  <link rel="stylesheet" href="../css/styles.css?v=20261226a">
+  <link rel="stylesheet" href="../css/styles.css?v=20261226b">
+  <link rel="stylesheet" href="../css/gsn.css?v=20261226b">
 
   <!-- Hide animated elements only when motion will actually run; fail open after 3s. -->
   <script>
@@ -34,14 +35,13 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="header header--float" data-header>
-    <div class="wrap header__inner">
-      <a class="logo" href="#top" aria-label="Growstack AI — back to top">
-        <svg class="logo__mark" viewBox="4 4 217 217" aria-hidden="true"><path fill="#2DA771" fill-rule="evenodd" d="M115 221 L221 141 L221 137 L197 114 L197 111 L221 88 L221 84 L115 4 L110 4 L4 84 L4 88 L28 111 L28 114 L4 137 L4 141 L110 221 Z M114 168 L111 168 L96 156 L95 111 L89 111 L65 130 L61 129 L40 113 L112 58 L185 112 L164 129 L160 130 L136 111 L130 111 L129 156 Z"/></svg>
-        Growstack
-      </a>
-      <a class="header__contact" href="../contact.html" target="_blank" rel="noopener">Contact <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span></a>
+  <header class="gsn" data-gsn data-page="investors" data-header>
+    <div class="gsn__in">
+      <a class="gsn__logo" href="../" aria-label="Growstack home"><svg viewBox="4 4 217 217" aria-hidden="true"><path fill="#2DA771" fill-rule="evenodd" d="M115 221 L221 141 L221 137 L197 114 L197 111 L221 88 L221 84 L115 4 L110 4 L4 84 L4 88 L28 111 L28 114 L4 137 L4 141 L110 221 Z M114 168 L111 168 L96 156 L95 111 L89 111 L65 130 L61 129 L40 113 L112 58 L185 112 L164 129 L160 130 L136 111 L130 111 L129 156 Z"/></svg><span>Growstack</span></a>
+      <nav class="gsn__tabs" aria-label="Main"><a href="../" data-k="home">Home</a><a href="../readiness.html" data-k="readiness">GTM readiness</a><a href="../partners.html" data-k="partners">Partners</a><a href="#top" data-k="investors" aria-current="page">Investors</a><a href="#game" data-k="game" data-spy="#game">The game<svg class="gsn__play" viewBox="0 0 8 9" aria-hidden="true"><path d="M0 0l8 4.5L0 9z"/></svg></a><a href="../contact.html" data-k="contact">Contact</a></nav>
+      <button class="gsn__menu" type="button" aria-expanded="false" aria-controls="gsn-sheet"><span>Menu</span><i aria-hidden="true"></i></button>
     </div>
+    <div class="gsn__sheet" id="gsn-sheet" hidden><nav aria-label="Main"><a href="../" data-k="home"><span>Home</span><span aria-hidden="true">→</span></a><a href="../readiness.html" data-k="readiness"><span>GTM readiness</span><span aria-hidden="true">→</span></a><a href="../partners.html" data-k="partners"><span>Partners</span><span aria-hidden="true">→</span></a><a href="#top" data-k="investors" aria-current="page"><span>Investors</span><span aria-hidden="true">→</span></a><a href="#game" data-k="game" data-spy="#game"><span>The game</span><span aria-hidden="true">→</span></a><a href="../contact.html" data-k="contact"><span>Contact</span><span aria-hidden="true">→</span></a></nav><p class="gsn__note">AI go-to-market, done with your team.</p></div>
   </header>
 
   <p class="frame-index" data-frame-index aria-hidden="true">
@@ -93,8 +93,36 @@
       </div>
     </section>
 
-    <!-- ===================== FRAME 02 — PORTFOLIO (one screen per company: company left, its CEO right) ===================== -->
-    <section class="frame portfolio" id="portfolio" data-frame="02" data-frame-label="Portfolio" aria-labelledby="portfolio-title">
+    <!-- ===================== FRAME 02 — THE GAME ===================== -->
+    <section class="frame game" id="game" data-frame="02" data-frame-label="The game" aria-labelledby="game-title">
+      <div class="wrap">
+        <div class="grid game__grid">
+          <div class="game__text">
+            <p class="label rule-label game__label" data-reveal="fade">See the stack at work</p>
+            <h2 class="heading game__title" id="game-title" data-reveal="words">Every tool works. <em>turgo makes them work as one.</em></h2>
+            <p class="lede game__lede" data-reveal="fade">Growstack Bricks is a two-minute game. Lay the Growstack base, add the tools and plug them into Claude one by one. Then snap turgo on top and watch it run a week of go-to-market by itself.</p>
+            <ol class="game__steps" data-reveal="fade" aria-label="The five steps of the game">
+              <li><span class="game__n">01</span><span>Lay the Growstack base</span></li>
+              <li><span class="game__n">02</span><span>Add the tools</span></li>
+              <li><span class="game__n">03</span><span>Plug them into Claude, one by one</span></li>
+              <li><span class="game__n">04</span><span>Snap turgo on top</span></li>
+              <li><span class="game__n">05</span><span>Let turgo run a week by itself</span></li>
+            </ol>
+            <div class="game__actions" data-reveal="fade">
+              <a class="venture__cta" href="game.html">Play the game <span aria-hidden="true">→</span></a>
+              <span class="game__note">About two minutes. Works on a phone.</span>
+            </div>
+          </div>
+          <a class="game__visual" href="game.html" aria-label="Play Growstack Bricks">
+            <span class="card__media game__media" data-reveal="clip"><img class="game__img" src="../assets/img/game-cover.jpg" srcset="../assets/img/game-cover-sm.jpg 900w, ../assets/img/game-cover.jpg 1600w" sizes="(max-width: 860px) 100vw, 56vw" alt="Growstack Bricks: turgo runs the twelve Growstack tools from one machine, with a live plan, buyers found and messages being written" width="1600" height="1000" loading="lazy" decoding="async"></span>
+            <span class="game__play" aria-hidden="true">Play <span>▶</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FRAME 03 — PORTFOLIO (one screen per company: company left, its CEO right) ===================== -->
+    <section class="frame portfolio" id="portfolio" data-frame="03" data-frame-label="Portfolio" aria-labelledby="portfolio-title">
       <div class="wrap">
         <div class="grid section-head">
           <p class="label rule-label section-head__label" data-reveal="fade">The portfolio</p>
@@ -106,10 +134,10 @@
           <li class="venture venture--turgo" style="--accent: #1E2A44">
             <div class="venture__text">
               <p class="venture__meta" data-reveal="fade"><span class="venture__num">01</span><span class="venture__rule" aria-hidden="true"></span><span>AI Marketing &amp; Revenue Engine</span></p>
-              <h3 class="venture__name" data-reveal="fade"><span class="card__logo" aria-hidden="true"><img src="../assets/img/logos/turgo.svg" alt="" width="44" height="44" loading="lazy"></span><span>Turgo.ai</span></h3>
+              <h3 class="venture__name" data-reveal="fade"><span class="card__logo" aria-hidden="true"><img src="../assets/img/logos/turgo.svg" alt="" width="44" height="44" loading="lazy"></span><span>turgo.ai</span></h3>
               <p class="venture__tagline" data-reveal="fade">Big-company autonomous marketing <em>for B2B SaaS and services.</em></p>
-              <p class="venture__desc" data-reveal="fade">Turgo finds companies that are ready to buy, reaches them on LinkedIn, email, WhatsApp and ads, and follows up until the meeting is booked — while you approve every message.</p>
-              <ol class="venture__steps" data-reveal="fade" aria-label="How Turgo works">
+              <p class="venture__desc" data-reveal="fade">turgo finds companies that are ready to buy, reaches them on LinkedIn, email, WhatsApp and ads, and follows up until the meeting is booked — while you approve every message.</p>
+              <ol class="venture__steps" data-reveal="fade" aria-label="How turgo works">
                 <li><span class="venture__step-n">01</span><span><strong>Learns your business</strong> — your buyers, message and voice, from your website.</span></li>
                 <li><span class="venture__step-n">02</span><span><strong>Runs every channel</strong> — email, LinkedIn, WhatsApp, content and paid ads.</span></li>
                 <li><span class="venture__step-n">03</span><span><strong>Books the meeting</strong> — replies handled, follow-ups sent, your CRM kept up to date.</span></li>
@@ -120,8 +148,8 @@
               </div>
             </div>
             <div class="venture__stage">
-              <a class="card venture__visual" href="https://turgo.ai/" data-company="turgo" aria-label="Turgo.ai — view company details"><div class="card__media lens-media" data-reveal="clip">
-              <svg class="lens-art" data-lens-art viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Turgo.ai logo">
+              <a class="card venture__visual" href="https://turgo.ai/" data-company="turgo" aria-label="turgo.ai — view company details"><div class="card__media lens-media" data-reveal="clip">
+              <svg class="lens-art" data-lens-art viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet" role="img" aria-label="turgo.ai logo">
                 <defs>
                   <clipPath id="lensClip"><circle data-lens-circle cx="800" cy="372" r="74"><animate attributeName="r" dur="10s" repeatCount="indefinite" values="74;74;1300;1300;74" keyTimes="0;.12;.52;.62;1" calcMode="spline" keySplines="0 0 1 1;.65 0 .25 1;0 0 1 1;.65 0 .25 1"/></circle></clipPath>
                   <mask id="lensRing" maskUnits="userSpaceOnUse" x="-600" y="-600" width="2200" height="1900">
@@ -191,7 +219,7 @@
           <li class="venture venture--b2bdata venture--flip" style="--accent: #34503D">
             <div class="venture__text">
               <p class="venture__meta" data-reveal="fade"><span class="venture__num">02</span><span class="venture__rule" aria-hidden="true"></span><span>B2B Data Intelligence</span></p>
-              <h3 class="venture__name" data-reveal="fade"><span class="card__logo" aria-hidden="true"><img src="../assets/img/logos/b2bdata.svg" alt="" width="44" height="44" loading="lazy"></span><span>B2BData.tech</span></h3>
+              <h3 class="venture__name" data-reveal="fade"><span class="card__logo" aria-hidden="true"><img src="../assets/img/logos/b2bdata.svg" alt="" width="44" height="44" loading="lazy"></span><span>b2bdata.tech</span></h3>
               <p class="venture__tagline" data-reveal="fade">Find the right people. <em>Unlock the right opportunities.</em></p>
               <p class="venture__desc" data-reveal="fade">Discover companies, identify decision-makers, enrich contacts and build targeted prospecting lists.</p>
               <div class="venture__actions" data-reveal="fade">
@@ -200,7 +228,7 @@
               </div>
             </div>
             <div class="venture__stage">
-              <a class="card venture__visual" href="https://b2bdata.tech/" data-company="b2bdata" aria-label="B2BData.tech — view company details"><div class="card__media" data-reveal="clip"><div class="card__parallax" data-parallax="8"><img class="card__img" src="../assets/img/b2bdata.jpg" srcset="../assets/img/b2bdata-sm.jpg 800w, ../assets/img/b2bdata.jpg 1491w" sizes="(max-width: 860px) 84vw, 33vw" alt="Business professionals meeting and networking inside a sweeping glass ring" width="1491" height="1055" loading="lazy" decoding="async"></div></div></a>
+              <a class="card venture__visual" href="https://b2bdata.tech/" data-company="b2bdata" aria-label="b2bdata.tech — view company details"><div class="card__media" data-reveal="clip"><div class="card__parallax" data-parallax="8"><img class="card__img" src="../assets/img/b2bdata.jpg" srcset="../assets/img/b2bdata-sm.jpg 800w, ../assets/img/b2bdata.jpg 1491w" sizes="(max-width: 860px) 84vw, 33vw" alt="Business professionals meeting and networking inside a sweeping glass ring" width="1491" height="1055" loading="lazy" decoding="async"></div></div></a>
               <a class="ceo" href="https://www.linkedin.com/in/srikanth-inuganti-032188173/" target="_blank" rel="noopener" data-parallax="5">
                 <span class="ceo__media"><img class="ceo__img" src="../assets/img/lego-srikanth.jpg" alt="Brick-built portrait of Srikanth Inuganti" width="914" height="1000" loading="lazy" decoding="async"></span>
                 <span class="ceo__meta">
@@ -270,8 +298,8 @@
       </div>
     </section>
 
-    <!-- ===================== FRAME 03 — CONNECTED ECOSYSTEM ===================== -->
-    <section class="frame frame--dark eco" id="ecosystem" data-frame="03" data-frame-label="Ecosystem" data-dark aria-labelledby="eco-title">
+    <!-- ===================== FRAME 04 — CONNECTED ECOSYSTEM ===================== -->
+    <section class="frame frame--dark eco" id="ecosystem" data-frame="04" data-frame-label="Ecosystem" data-dark aria-labelledby="eco-title">
       <div class="wrap eco__wrap">
         <div class="eco__left">
           <p class="label rule-label eco__label" data-reveal="fade">The ecosystem</p>
@@ -285,12 +313,12 @@
             <li class="cap" data-reveal="fade">
               <span class="cap__n">01</span>
               <span class="cap__text"><span class="cap__cat">Discovery</span><span class="cap__title">Discover <em>opportunities.</em></span></span>
-              <a class="cap__product" href="https://b2bdata.tech/" data-company="b2bdata">B2BData.tech<span class="cap__arrow" aria-hidden="true">→</span><span class="sr-only"> — view company details</span></a>
+              <a class="cap__product" href="https://b2bdata.tech/" data-company="b2bdata">b2bdata.tech<span class="cap__arrow" aria-hidden="true">→</span><span class="sr-only"> — view company details</span></a>
             </li>
             <li class="cap" data-reveal="fade">
               <span class="cap__n">02</span>
               <span class="cap__text"><span class="cap__cat">Engagement</span><span class="cap__title">Engage <em>customers.</em></span></span>
-              <a class="cap__product" href="https://turgo.ai/" data-company="turgo">Turgo.ai<span class="cap__arrow" aria-hidden="true">→</span><span class="sr-only"> — view company details</span></a>
+              <a class="cap__product" href="https://turgo.ai/" data-company="turgo">turgo.ai<span class="cap__arrow" aria-hidden="true">→</span><span class="sr-only"> — view company details</span></a>
             </li>
             <li class="cap" data-reveal="fade">
               <span class="cap__n">03</span>
@@ -323,34 +351,6 @@
       </div>
     </section>
 
-    <!-- ===================== FRAME 04 — THE GAME ===================== -->
-    <section class="frame game" id="game" data-frame="04" data-frame-label="The game" aria-labelledby="game-title">
-      <div class="wrap">
-        <div class="grid game__grid">
-          <div class="game__text">
-            <p class="label rule-label game__label" data-reveal="fade">See the stack at work</p>
-            <h2 class="heading game__title" id="game-title" data-reveal="words">Every tool works. <em>turgo makes them work as one.</em></h2>
-            <p class="lede game__lede" data-reveal="fade">Growstack Bricks is a two-minute game. Lay the Growstack base, add the tools and plug them into Claude one by one. Then snap turgo on top and watch it run a week of go-to-market by itself.</p>
-            <ol class="game__steps" data-reveal="fade" aria-label="The five steps of the game">
-              <li><span class="game__n">01</span><span>Lay the Growstack base</span></li>
-              <li><span class="game__n">02</span><span>Add the tools</span></li>
-              <li><span class="game__n">03</span><span>Plug them into Claude, one by one</span></li>
-              <li><span class="game__n">04</span><span>Snap turgo on top</span></li>
-              <li><span class="game__n">05</span><span>Let turgo run a week by itself</span></li>
-            </ol>
-            <div class="game__actions" data-reveal="fade">
-              <a class="venture__cta" href="game.html">Play the game <span aria-hidden="true">→</span></a>
-              <span class="game__note">About two minutes. Works on a phone.</span>
-            </div>
-          </div>
-          <a class="game__visual" href="game.html" aria-label="Play Growstack Bricks">
-            <span class="card__media game__media" data-reveal="clip"><img class="game__img" src="../assets/img/game-cover.jpg" srcset="../assets/img/game-cover-sm.jpg 900w, ../assets/img/game-cover.jpg 1600w" sizes="(max-width: 860px) 100vw, 56vw" alt="Growstack Bricks: turgo runs the twelve Growstack tools from one machine, with a live plan, buyers found and messages being written" width="1600" height="1000" loading="lazy" decoding="async"></span>
-            <span class="game__play" aria-hidden="true">Play <span>▶</span></span>
-          </a>
-        </div>
-      </div>
-    </section>
-
     <!-- ===================== FRAME 05 — INVESTMENT VISION ===================== -->
     <section class="frame vision" id="vision" data-frame="05" data-frame-label="Vision" aria-labelledby="vision-title">
       <div class="wrap">
@@ -379,7 +379,7 @@
               <div class="pillar" data-reveal="fade"><dt class="pillar__name">Support</dt><dd class="pillar__text">Helping each platform grow — and connecting it to the rest of the ecosystem.</dd></div>
             </dl>
             <p class="vision__note" data-reveal="fade">
-              Turgo.ai, B2BData.tech, VoiceCab and Pipey are platforms Growstack invests in, builds and supports,
+              turgo.ai, b2bdata.tech, VoiceCab and Pipey are platforms Growstack invests in, builds and supports,
               brought together as one connected ecosystem.
             </p>
           </div>
@@ -423,8 +423,8 @@
         </div>
         <nav class="footer__col" aria-label="Portfolio">
           <p class="label">Portfolio</p>
-          <a href="https://turgo.ai/" target="_blank" rel="noopener">Turgo.ai</a>
-          <a href="https://b2bdata.tech/" target="_blank" rel="noopener">B2BData.tech</a>
+          <a href="https://turgo.ai/" target="_blank" rel="noopener">turgo.ai</a>
+          <a href="https://b2bdata.tech/" target="_blank" rel="noopener">b2bdata.tech</a>
           <a href="https://voicecab.tech/" target="_blank" rel="noopener">VoiceCab</a>
           <a href="https://pipey.tech/" target="_blank" rel="noopener">Pipey</a>
         </nav>
@@ -435,11 +435,7 @@
         </div>
         <nav class="footer__col" aria-label="Company">
           <p class="label">Company</p>
-          <a href="../contact.html" target="_blank" rel="noopener">Contact</a>
           <a href="mailto:meghana@growstack.ai">Email</a>
-          <a href="../partners.html">Partners</a>
-          <a href="../readiness.html">GTM readiness</a>
-          <a href="game.html">Play the game</a>
           <!-- Add social profiles here once the URLs are confirmed, e.g.
           <a href="https://www.linkedin.com/company/…" target="_blank" rel="noopener">LinkedIn</a> -->
         </nav>
@@ -466,7 +462,7 @@
           <p class="company__meta label" data-stagger><span data-company-index>01</span> / 04 <span class="company__meta-sep" aria-hidden="true"></span> Growstack portfolio</p>
           <span class="company__logo" data-stagger data-company-logo-wrap aria-hidden="true"><img data-company-logo src="../assets/img/logos/turgo.svg" alt="" width="64" height="64"></span>
           <p class="company__category label" data-stagger data-company-category></p>
-          <h2 class="company__name" id="company-name" data-stagger data-company-name>Turgo.ai</h2>
+          <h2 class="company__name" id="company-name" data-stagger data-company-name>turgo.ai</h2>
           <p class="company__headline" data-stagger data-company-headline></p>
           <p class="company__desc" data-stagger data-company-desc></p>
 
@@ -516,7 +512,8 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js" defer></script>
-  <script src="../js/companies.js?v=20261210a" defer></script>
+  <script src="../js/companies.js?v=20261226b" defer></script>
+  <script src="../js/gsn.js?v=20261226b" defer></script>
   <script src="../js/main.js?v=20261210a" defer></script>
 </body>
 </html>
